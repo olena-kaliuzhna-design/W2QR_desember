@@ -35,11 +35,11 @@
     <h1 class="page-title">How Encryption Works</h1>
     <p class="page-sub">The cryptographic details behind W2QR — honey encryption, Argon2id, and Strong Password derivation.</p>
         <article class="prose">
-<h3>Honey Encryption</h3>
+<h2 class="look-h3">Honey Encryption</h2>
 <p>Traditional encryption (AES, ChaCha20) produces random garbage when the wrong password is used. An attacker brute-forcing passwords immediately knows when the correct one is found — the output suddenly makes sense.</p>
 <p>Honey encryption (Juels &amp; Ristenpart, Eurocrypt 2014) eliminates this signal. W2QR maps your mnemonic to its BIP-39 entropy bits, then XOR-masks them with an Argon2id-derived key. Because BIP-39 entropy is uniformly distributed, every key produces valid entropy — and therefore a valid mnemonic.</p>
 <p>An attacker trying a million passwords gets a million real-looking seed phrases, each controlling a different wallet. To identify the real one, they must derive addresses from each mnemonic and check them against the blockchain — economically infeasible at scale.</p>
-<h3>Key Derivation — Argon2id</h3>
+<h2 class="look-h3">Key Derivation — Argon2id</h2>
 <p>Your password is processed through Argon2id — a memory-hard key derivation function that is the OWASP-recommended choice for password hashing. W2QR uses:</p>
 <ul>
 <li>64 MB memory (makes GPU/ASIC attacks expensive)</li>
@@ -48,20 +48,20 @@
 <li>32-byte output (256-bit derived key)</li>
 </ul>
 <p>These parameters are stored in the QR code, so future versions can increase them without breaking existing backups.</p>
-<h3>Honey Encryption Flow</h3>
+<h2 class="look-h3">Honey Encryption Flow</h2>
 <p>The key derivation flow:</p>
-<pre>A = Argon2id(password, salt, 64MB, 3 iterations)
+<pre tabindex="0">A = Argon2id(password, salt, 64MB, 3 iterations)
 K = A[0..entropyLength]
 ciphertext = XOR(mnemonicEntropy, K)</pre>
 <p>Every password produces valid BIP-39 entropy — no password verifier exists.</p>
-<h3>Strong Password Derivation</h3>
+<h2 class="look-h3">Strong Password Derivation</h2>
 <p>The <strong>Strong Password Generator</strong> takes a memorable phrase in your native language and deterministically derives a cryptographic password with over 150 bits of entropy. The same phrase always produces the same password, so you can regenerate it any time.</p>
 <p>The derived password is long and complex enough to resist brute-force attacks even from quantum computers — requiring ~10⁴⁵ years on a powerful GPU cluster, or ~175 billion years with a hypothetical quantum computer running Grover’s algorithm.</p>
 <p>Store the generated password as a separate <strong>password QR code</strong>. Print it on a plastic card alongside your wallet QR — two credit-card-sized cards that together give you easy, durable access to your wallet. If you ever lose the password QR, simply regenerate it from the same phrase.</p>
-<h3>W2QR Cards — Honey Encryption</h3>
+<h2 class="look-h3">W2QR Cards — Honey Encryption</h2>
 <p>A W2QR Card’s QR code contains random bytes generated during card creation. These random bytes are a valid honey-encrypted payload — applying any password via Argon2id + XOR produces a valid BIP-39 mnemonic. The user’s chosen password determines which wallet the card activates.</p>
 <p>Print both your wallet QR and password QR on plastic cards for durable, portable access. Two credit-card-sized cards that together give you easy access to your wallet — no app to install, no account to create.</p>
-<h3>No Password Verifier</h3>
+<h2 class="look-h3">No Password Verifier</h2>
 <p>W2QR never stores a password hash, password-derived MAC, AEAD tag under a password-derived key, known plaintext sentinel, or wallet address. There is no way to check if a password is correct without deriving addresses and checking the blockchain. This is the core security guarantee of honey encryption.</p>
 
         </article>

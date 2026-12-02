@@ -330,3 +330,34 @@ button { cursor: pointer; }
 .logo-pill { padding: 10px 18px 10px 14px; }
 .logo-pill .logo-full { height: 26px; width: auto; display: block; color: var(--ink); }
 @media (max-width: 480px) { .logo-pill .logo-full { height: 22px; } }
+
+/* =========================================================
+   Accessibility (WCAG 2.2 AA) — contrast fixes, December 2026
+   ========================================================= */
+:root {
+  --muted: #aebfdc;               /* secondary text: ≥4.5:1 even on nested glass cards */
+  --dim: #8a9cc4;                 /* small/secondary text: ≥4.5:1 on bg and panels */
+  --field-line: rgba(255, 255, 255, 0.45);  /* form-field borders: ≥3:1 */
+  --switch-off: #7b8fbd;          /* switch track when off: ≥3:1 */
+}
+:root[data-theme="light"] {
+  --muted: #52648c;
+  --violet: #1a52bb;
+  --lilac: #1a52bb;
+  --pink: #1f4fae;                /* code text in light mode (was near-white) */
+  --dim: #5f7196;
+  --ok: #0d6e49;
+  --warn: #9a5b00;
+  --danger: #c42b47;
+  --field-line: rgba(13, 27, 62, 0.5);
+  --switch-off: #7a8bb0;
+}
+.input, .textarea, .select { border-color: var(--field-line); }
+.switch { background: var(--switch-off); }
+.switch::after { box-shadow: 0 0 0 1px rgba(13, 27, 62, .35), 0 2px 6px rgba(0,0,0,.25); }
+.seg { border-color: var(--field-line); }
+.radio-card { border-color: var(--field-line); }
+.dropzone { border-color: var(--field-line); }
+.ghost-btn { border-color: var(--field-line); }
+.check input, .radio-card input { outline: 1px solid transparent; }
+:focus-visible { outline: 2px solid var(--lilac); outline-offset: 3px; }

@@ -35,13 +35,13 @@
     <h1 class="page-title">W2QR Cards</h1>
     <p class="page-sub">Print your wallet QR and password QR on credit-card-sized plastic cards for durable, portable access.</p>
         <article class="prose">
-<h3>What are W2QR Cards?</h3>
+<h2 class="look-h3">What are W2QR Cards?</h2>
 <p>W2QR Cards are pre-printed physical or digital cards containing a QR code with honey-encrypted data. The card does not hold any specific wallet — instead, when you activate it with a password, honey encryption derives a valid BIP-39 mnemonic from the card’s data. <strong>Your password choice determines which wallet is created.</strong></p>
 <p>You can design and print cards before any wallet exists. When you’re ready, scan the card, enter a password, and your wallet is created. Use the <a href="strong-password.html">Strong Password Generator</a> to derive a quantum-resistant password from a memorable phrase in your native language and store it as a password QR. Print both QR codes on plastic cards for easy, durable access.</p>
-<h3>Creating a card</h3>
+<h2 class="look-h3">Creating a card</h2>
 <p>Use the <a href="card.html">Card Designer</a> to create a card. Choose from 5 templates (Midnight, Ocean, Emerald, Graphite, Light), add a nickname and wallet code, then print or download your card.</p>
 <p>The card’s QR code contains randomly generated honey-encrypted data. Because of W2QR’s honey encryption, any password applied to this data will produce a valid BIP-39 seed phrase — there is no “correct” or “incorrect” password built into the card.</p>
-<h3>Activation flow</h3>
+<h2 class="look-h3">Activation flow</h2>
 <ol class="steps steps--sm">
 <li><p><strong>Scan the card</strong> — use your camera or upload a photo of the QR code. W2QR detects the card data and presents the activation flow.</p></li>
 <li><p><strong>Choose a password</strong> — your password, combined with the card’s QR data, creates your unique wallet. Honey encryption ensures every password produces a valid mnemonic — your choice determines which wallet you get.</p></li>
@@ -50,17 +50,17 @@
 <li><p><strong>Print plastic cards</strong> — print your wallet QR and password QR on credit-card-sized plastic cards. Two physical pieces that must be combined to open the wallet. Back up the wallet QR to Google Drive for extra redundancy.</p></li>
 </ol>
 <p>Your card is now activated. If you lose the password QR, regenerate it from the same phrase.</p>
-<h3>Security</h3>
+<h2 class="look-h3">Security</h2>
 <ul class="checklist">
 <li><strong>Honey encryption</strong> — every password produces a valid wallet. An attacker who obtains the card must check each candidate on the blockchain.</li>
 <li><strong>Strong Password</strong> — over 150 bits of entropy derived from a memorable phrase in your native language. Brute-forcing requires ~10⁴⁵ years on classical hardware, ~175 billion years with quantum computers.</li>
 <li><strong>Two plastic cards</strong> — wallet QR and password QR are two physical pieces that must be combined to open the wallet. Store them separately.</li>
 <li><strong>Google Drive backup</strong> — back up your encrypted wallet QR to Google Drive. If you lose the physical card, restore from the cloud.</li></ul>
-<h3>How the cards work together</h3>
+<h2 class="look-h3">How the cards work together</h2>
 <p>The <strong>wallet QR card</strong> holds your encrypted wallet data. The <strong>password QR card</strong> holds the strong password generated from your memorable phrase. Together, the two cards provide access to your wallet — scan both to unlock.</p>
 <p>Store the two cards separately for security. If you lose the password QR card, regenerate it from the same phrase using the Strong Password Generator. If you lose the wallet QR card, restore it from your Google Drive backup.</p>
 <div class="note">
-<h3>Important notes</h3>
+<h2 class="look-h3">Important notes</h2>
 <p><strong>Use the Strong Password Generator.</strong> A strong password derived from a memorable phrase in your native language provides quantum-resistant protection (&gt;150 bits of entropy). If you forget the phrase, any password still produces a valid-looking wallet — but only the original phrase regenerates the correct password.</p>
 <p><strong>Protect your wallet QR card.</strong> The printed QR on the card provides password-protected access via honey encryption. Anyone who obtains both cards can open the wallet. Store them in separate secure locations.</p>
 <p>Treat the physical cards with the same care you would give to any seed phrase backup. If a card is compromised, move funds to a new wallet.</p>

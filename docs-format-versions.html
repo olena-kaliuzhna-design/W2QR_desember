@@ -35,14 +35,14 @@
     <h1 class="page-title">QR Format Versions</h1>
     <p class="page-sub">W2QR reads all historical QR formats. New backups use the latest format.</p>
         <article class="prose">
-<h3>Version history</h3>
+<h2 class="look-h3">Version history</h2>
 <div class="versions">
-<div class="version"><span class="badge">V1</span><h4>Legacy — text2qr.com</h4><p>AES-256-CBC with CryptoJS / OpenSSL EVP_BytesToKey (MD5, 1 iteration, 8-byte salt). URL format: <code>text2qr.com/?ds=&lt;base64&gt;</code>. Deterministic fallback for non-BIP-39 content. Still fully supported for reading.</p></div>
-<div class="version"><span class="badge badge--ok">V2B</span><h4>Current default</h4><p>Honey encryption with Argon2id. XOR of BIP-39 entropy with Argon2id-derived key — every password produces a valid mnemonic. This is the current default format.</p></div>
-<div class="version"><span class="badge">V2B Light</span><h4>Plastic Card — Pre-Activation</h4><p>Identical encryption to V2B (Argon2id + XOR honey encryption), but created for pre-printed plastic cards. Contains no server-side registration and no recovery materials. Print both wallet QR and password QR on separate plastic cards for durable access.</p></div>
-<div class="version"><span class="badge">Card</span><h4>W2QR Card — Pre-Printed Wallet</h4><p>Uses the V2B (V4 envelope) format. The QR contains random bytes generated during card creation. When activated with a password, honey encryption derives a valid BIP-39 mnemonic. Use with the Strong Password Generator for quantum-resistant protection.</p></div>
+<div class="version"><span class="badge">V1</span><h3 class="look-h4">Legacy — text2qr.com</h3><p>AES-256-CBC with CryptoJS / OpenSSL EVP_BytesToKey (MD5, 1 iteration, 8-byte salt). URL format: <code>text2qr.com/?ds=&lt;base64&gt;</code>. Deterministic fallback for non-BIP-39 content. Still fully supported for reading.</p></div>
+<div class="version"><span class="badge badge--ok">V2B</span><h3 class="look-h4">Current default</h3><p>Honey encryption with Argon2id. XOR of BIP-39 entropy with Argon2id-derived key — every password produces a valid mnemonic. This is the current default format.</p></div>
+<div class="version"><span class="badge">V2B Light</span><h3 class="look-h4">Plastic Card — Pre-Activation</h3><p>Identical encryption to V2B (Argon2id + XOR honey encryption), but created for pre-printed plastic cards. Contains no server-side registration and no recovery materials. Print both wallet QR and password QR on separate plastic cards for durable access.</p></div>
+<div class="version"><span class="badge">Card</span><h3 class="look-h4">W2QR Card — Pre-Printed Wallet</h3><p>Uses the V2B (V4 envelope) format. The QR contains random bytes generated during card creation. When activated with a password, honey encryption derives a valid BIP-39 mnemonic. Use with the Strong Password Generator for quantum-resistant protection.</p></div>
 </div>
-<h3>How detection works</h3>
+<h2 class="look-h3">How detection works</h2>
 <p>When you scan or upload a QR code, W2QR automatically detects the format:</p>
 <ul>
 <li>URL with <code>?ds=</code> and no <code>v=</code> parameter → V1 (text2qr.com legacy)</li>
@@ -50,9 +50,9 @@
 <li>Binary data with version byte 5 → treated as V2B (legacy format, password-only)</li>
 <li>URL with hash fragment <code>#ds=</code> and raw binary payload → V4 (Card, honey encryption)</li></ul>
 <p>You do not need to know or remember which format your QR uses — W2QR handles it automatically.</p>
-<h3>Data encoding</h3>
+<h2 class="look-h3">Data encoding</h2>
 <p>V1 and V2B use URL-encoded Base64 within a URL string.</p>
-<h3>Migration</h3>
+<h2 class="look-h3">Migration</h2>
 <p>Old QR codes never expire. You can continue using legacy format QR codes indefinitely. If you want the latest security features, create a new QR with the same seed phrase — your old QR still works as a backup.</p>
 
         </article>

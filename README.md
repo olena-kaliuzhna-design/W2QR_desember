@@ -22,6 +22,17 @@ All pages of the live site were compared with this prototype, line by line.
   - Create Encrypted Wallet: the bottom link reads “Back”, as on the live site.
   - Home: the two tagline points are stacked; `?how=create-seed-qr` matches the live site's link (the old `create-seed` still works).
 
+## Accessibility (WCAG 2.2 AA)
+
+Checked on 2 December 2026 with axe-core on all 27 pages, in the dark and light themes, on desktop (1440 px) and mobile (390 px), plus a pixel-level contrast check of text over the home-page gradient. Result: no violations.
+
+- Text contrast ≥ 4.5:1 (≥ 3:1 for large text) in both themes, including small grey text, code, and green/amber/red accents in light mode.
+- Form fields, switches and segmented controls have a visible boundary ≥ 3:1.
+- The lower part of the home sky is slightly deeper blue, and the small text on it is lighter, so it stays readable.
+- Headings follow a correct outline (no skipped levels); re-levelled headings keep their original look.
+- Wide tables and code blocks can be scrolled with the keyboard.
+- Keyboard focus ring, 24 px+ targets and reduced-motion support were already in place.
+
 ## Run / publish
 
 - **Locally:** open `index.html` in a browser, or run `npx serve .`

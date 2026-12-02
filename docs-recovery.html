@@ -35,28 +35,28 @@
     <h1 class="page-title">Recovery & Backup</h1>
     <p class="page-sub">W2QR provides simple, reliable ways to recover your wallet: Google Drive backup for your QR and password regeneration from your memorable phrase.</p>
         <article class="prose">
-<h3>Password-Based Access</h3>
+<h2 class="look-h3">Password-Based Access</h2>
 <p>The primary way to access your wallet is with your encrypted QR and your password. Scan the QR (or upload, paste, or restore from Google Drive), enter your password, and W2QR decrypts your seed phrase in your browser using WebAssembly. No server interaction is needed for password-based decryption.</p>
 <p>If you used the <a href="strong-password.html">Strong Password Generator</a>, you can regenerate the password from your memorable phrase at any time — the derivation is deterministic.</p>
-<h3>Google Drive Backup</h3>
+<h2 class="look-h3">Google Drive Backup</h2>
 <p>Back up your encrypted QR data to Google Drive using <a href="cloud-backup.html">Cloud Backup</a>. The backup is ciphertext — Google stores the file but cannot read your password, seed phrase, or private keys.</p>
 <p>If you lose your QR code, restore the encrypted data from Google Drive. This is equivalent to scanning the printed QR or uploading a photo — the restored data is still ciphertext and requires your password to open.</p>
-<h3>Password Recovery via Catchy Phrase</h3>
+<h2 class="look-h3">Password Recovery via Catchy Phrase</h2>
 <p>If your password was generated using the <a href="strong-password.html">Strong Password Generator</a> from a memorable phrase, you can recover it by entering the same phrase again. The generator uses a deterministic derivation — the same phrase always produces the same password.</p>
 <p>This means your password QR is also recoverable: regenerate the password, then create a new password QR. Your memory of the phrase <em>is</em> the backup.</p>
-<h3>Recovery scenarios</h3>
-<div class="table-wrap"><table><tr><th>Lost</th><th>Recover with</th></tr>
+<h2 class="look-h3">Recovery scenarios</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 1"><table><tr><th>Lost</th><th>Recover with</th></tr>
 <tr><td>Lost QR code / wallet card</td><td>Restore encrypted data from Google Drive backup</td></tr>
 <tr><td>Lost password QR / card</td><td>Regenerate password from your memorable phrase (Strong Password Generator)</td></tr>
 <tr><td>Lost both cards</td><td>Google Drive backup + phrase regeneration → full recovery</td></tr>
 <tr><td>New device</td><td>Scan your QR or restore from Drive</td></tr>
 <tr><td>Forgot your memorable phrase</td><td>No password recovery — the phrase is the only password backup (by design)</td></tr></table></div>
-<h3>W2QR Card &amp; Plastic Card recovery</h3>
+<h2 class="look-h3">W2QR Card &amp; Plastic Card recovery</h2>
 <p>Cards use the same honey encryption as any W2QR wallet. Recovery follows the standard process: if you lose the card, restore from Google Drive backup. If you forget the password, regenerate it from your memorable phrase (if you used the Strong Password Generator).</p>
 <p>The physical card remains usable with its original password. Honey encryption means any password produces a valid mnemonic, but only the original password produces the correct wallet.</p>
-<h3>Recovery Codes (Legacy)</h3>
+<h2 class="look-h3">Recovery Codes (Legacy)</h2>
 <p>Earlier versions of W2QR issued recovery codes (starting with <code>RC1-</code>). Recovery codes are no longer generated for new wallets. If you have an existing wallet with a recovery code, it will continue to work for that wallet.</p>
-<h3>Trust boundaries</h3>
+<h2 class="look-h3">Trust boundaries</h2>
 <p>Google Drive stores only encrypted ciphertext. The W2QR server never receives your password, seed phrase, or private keys. The system is designed so that no single point of failure can expose your seed phrase — your QR + password is the only combination that opens your wallet.</p>
 <p><a href="docs-security-model.html">Read the full security model →</a></p>
 

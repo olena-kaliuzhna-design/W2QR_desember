@@ -48,14 +48,14 @@
 <p>This means your password QR is also recoverable: regenerate the password from your phrase, then create a new password QR. No backup file needed — your memory of the phrase <em>is</em> the backup.</p></li>
 </ol>
 <p class="table-cap">Recovery summary</p>
-<div class="table-wrap"><table><tr><th>You lost</th><th>How to recover</th></tr>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 1"><table><tr><th>You lost</th><th>How to recover</th></tr>
 <tr><td>Wallet QR / card</td><td>Restore from Google Drive backup</td></tr>
 <tr><td>Password QR / card</td><td>Regenerate password from your memorable phrase in the Strong Password Generator</td></tr>
 <tr><td>Both cards</td><td>Drive backup + phrase regeneration → full recovery</td></tr>
 <tr><td>New device</td><td>Scan your QR or restore from Drive</td></tr>
 <tr><td>Forgot your phrase</td><td>No recovery — the phrase is the only password backup (by design)</td></tr></table></div>
 <h2>What an attacker faces</h2>
-<div class="table-wrap"><table><tr><th>Attacker has</th><th>Still blocked by</th></tr>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 2"><table><tr><th>Attacker has</th><th>Still blocked by</th></tr>
 <tr><td>Wallet QR only</td><td>Password (150+ bit strong password)</td></tr>
 <tr><td>Wallet QR + guessed password</td><td>No way to confirm the guess without blockchain verification</td></tr>
 <tr><td>Google Drive backup only</td><td>Same as QR only — backup is ciphertext</td></tr>

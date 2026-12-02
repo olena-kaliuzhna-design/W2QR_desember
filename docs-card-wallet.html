@@ -35,10 +35,10 @@
     <h1 class="page-title">W2QR Cards</h1>
     <p class="page-sub">Pre-printed physical or digital cards with QR codes that become crypto wallets when activated.</p>
         <article class="prose">
-<h3>What are W2QR Cards?</h3>
+<h2 class="look-h3">What are W2QR Cards?</h2>
 <p>A W2QR Card is a physical card (or digital equivalent) that carries a pre-printed QR code. The QR code contains random data that, through <strong>honey encryption</strong>, becomes a real cryptocurrency wallet when you activate it with your password.</p>
 <p>The key property: <strong>any password produces a valid wallet</strong>. The password you choose during activation determines which wallet the card creates. An attacker who obtains your card cannot determine which wallet it “really” holds without your password.</p>
-<h3>Creating a Card</h3>
+<h2 class="look-h3">Creating a Card</h2>
 <ol class="steps steps--sm">
 <li><p>Go to <a href="card.html">Create Card</a></p></li>
 <li><p>Choose a design template: <strong>Midnight</strong> (default), <strong>Ocean</strong>, <strong>Emerald</strong>, <strong>Graphite</strong>, or <strong>Light</strong></p></li>
@@ -47,22 +47,22 @@
 <li><p>Print the card or save the digital image</p></li>
 </ol>
 <p>Cards follow the CR80/ID-1 standard (85.60 × 53.98 mm) — the same size as a credit card.</p>
-<h3>Activating a Card</h3>
+<h2 class="look-h3">Activating a Card</h2>
 <ol class="steps steps--sm">
 <li><p>Go to <a href="activate.html">Activate Card</a> and scan or upload the card's QR code</p></li>
 <li><p>Choose a strong password — this password, combined with the card's QR data, creates your unique wallet</p></li>
 <li><p>Save your recovery phrase (12 BIP-39 words)</p></li>
 <li><p>Use the <a href="strong-password.html">Strong Password Generator</a> for maximum protection — derive a quantum-resistant password from a memorable phrase in your native language and store it as a password QR. Optionally back up the wallet QR to Google Drive.</p></li>
 </ol>
-<h3>Security Properties</h3>
+<h2 class="look-h3">Security Properties</h2>
 <ul class="checklist">
 <li><strong>No password oracle</strong> — every password produces a valid wallet. There is no way to tell if a password is “correct” without checking the resulting wallet on the blockchain.</li>
 <li><strong>Plausible deniability</strong> — if someone obtains your card, they cannot prove which wallet it holds. Any password they try will produce a real wallet.</li>
 <li><strong>Brute-force resistance</strong> — Argon2id key derivation (64 MB, 3 iterations) makes each password attempt computationally expensive.</li>
 <li><strong>Strong Password</strong> — use the generator to derive a quantum-resistant password (&gt;150 bits of entropy) from a memorable phrase in your native language. Store it as a password QR on a second plastic card.</li></ul>
-<h3>Card Format</h3>
+<h2 class="look-h3">Card Format</h2>
 <p>Card QR codes use the <strong>V4 envelope</strong> (basic honey encryption). The QR encodes a URL in the format:</p>
-<pre>https://w2qr.com/restore#ds=&lt;base64url-encoded-data&gt;</pre>
+<pre tabindex="0">https://w2qr.com/restore#ds=&lt;base64url-encoded-data&gt;</pre>
 <p>The <code>ds</code> parameter contains the honey-encrypted payload. Your password, processed through Argon2id, decrypts it into a valid BIP-39 mnemonic.</p>
 <p class="link-row"><a href="card.html">Create a Card →</a><a href="activate.html">Activate a Card →</a><a href="strong-password.html">Strong Password Generator →</a><a href="docs-plastic-cards.html">Card Printing Guide →</a><a href="docs-how-encryption-works.html">How Encryption Works →</a></p>
 

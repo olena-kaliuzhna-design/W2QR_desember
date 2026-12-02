@@ -21,7 +21,7 @@
     <h1 class="page-title">Frequently Asked Questions</h1>
     <p class="page-sub">Step-by-step explanations for every W2QR feature.</p>
     <article class="prose">
-<h3 class="faq-group">Honey Encryption</h3>
+<h2 class="faq-group">Honey Encryption</h2>
 <details class="faq"><summary>What is honey encryption and why does W2QR use it?</summary><ol class="mini">
 <li>Honey encryption is a cryptographic technique where every possible decryption key (password) produces a valid-looking plaintext.</li>
 <li>In W2QR, every password you try yields a valid BIP-39 mnemonic — there is no "wrong password" error.</li>
@@ -39,7 +39,7 @@
 <li>This is the core security guarantee of honey encryption.</li></ol></details>
 <p class="link-row"><a href="honey-encryption.html">Visual Explainer →</a><a href="docs-how-encryption-works.html">Technical Deep Dive →</a></p>
 
-<h3 class="faq-group">Encryption Mode</h3>
+<h2 class="faq-group">Encryption Mode</h2>
 <details class="faq"><summary>Do I need to choose an encryption mode?</summary><ol class="mini">
 <li>No. New encrypted wallet creation uses one password-based flow.</li>
 <li>Enter your seed phrase, choose a password, and W2QR produces a honey-encrypted QR code.</li>
@@ -50,7 +50,7 @@
 <li>Previously created QR codes (V1, V2B) continue to work. W2QR detects the format automatically.</li>
 <li>New wallets follow the single password-based flow with optional backups.</li></ol></details>
 
-<h3 class="faq-group">Strong Password &amp; Password QR</h3>
+<h2 class="faq-group">Strong Password &amp; Password QR</h2>
 <details class="faq"><summary>What is the Strong Password Generator?</summary><ol class="mini">
 <li>The Strong Password Generator transforms a memorable phrase you choose — in any language — into a cryptographic password with over 150 bits of entropy.</li>
 <li>For example, "I was born in London, and my whole family is from that same area" becomes a long, complex password that would take ~10⁴⁵ years to brute-force on a powerful GPU cluster.</li>
@@ -66,7 +66,7 @@
 <li>The difference: a weak regular password has fewer possible combinations to try. A strong generated password from a memorable phrase has over 150 bits of entropy, making exhaustive search infeasible by any known technology.</li></ol></details>
 <p class="link-row"><a href="strong-password.html">Strong Password Generator →</a></p>
 
-<h3 class="faq-group">Backup &amp; Restore</h3>
+<h2 class="faq-group">Backup &amp; Restore</h2>
 <details class="faq"><summary>What happens if I forget my password?</summary><ol class="mini">
 <li>The password is the only decryption key. W2QR cannot reset or recover it for you — this is by design.</li>
 <li>If your password was generated with the Strong Password Generator from a memorable phrase in your native language, open the generator, re-enter the same phrase, and recover your password. The derivation is deterministic — the same phrase always produces the same password.</li>
@@ -83,7 +83,7 @@
 <li>If you backed up to Google Drive, restore the encrypted backup from the Cloud Backup page. This is equivalent to having another copy of the QR.</li>
 <li>You still need your password to decrypt. The backup is ciphertext only.</li></ol></details>
 
-<h3 class="faq-group">Create Encrypted Wallet</h3>
+<h2 class="faq-group">Create Encrypted Wallet</h2>
 <details class="faq"><summary>How do I create an encrypted QR code for my mnemonic?</summary><ol class="mini">
 <li>Go to Create &gt; New Encrypted Wallet from the top menu.</li>
 <li>Enter your BIP-39 seed phrase (12 or 24 words) or generate a new one.</li>
@@ -93,7 +93,7 @@
 <li>Optionally back up to Google Drive from the result page.</li>
 <li>Your mnemonic never leaves your browser — no data is sent to any server.</li></ol></details>
 
-<h3 class="faq-group">Open Wallet</h3>
+<h2 class="faq-group">Open Wallet</h2>
 <details class="faq"><summary>How do I decrypt my QR code to recover my mnemonic?</summary><ol class="mini">
 <li>Go to "Open Wallet" from the top menu.</li>
 <li>Scan your encrypted QR code using your camera, or upload the QR image / paste the data.</li>
@@ -102,7 +102,7 @@
 <li>Your mnemonic is displayed on screen. Copy it, view wallet details, or open in the built-in wallet.</li>
 <li>The mnemonic exists in browser memory only during this session — it is not stored anywhere.</li></ol></details>
 
-<h3 class="faq-group">Wallet &amp; Compatibility</h3>
+<h2 class="faq-group">Wallet &amp; Compatibility</h2>
 <details class="faq"><summary>Do I need a wallet app like MetaMask or Coinomi?</summary><ol class="mini">
 <li>No. W2QR works as a standalone "QR code app" — no external wallet software is required.</li>
 <li>After decrypting your seed phrase, you can use the built-in W2QR wallet to view addresses, check balances, and manage assets.</li>
@@ -113,7 +113,7 @@
 <li>V2 — Current default. Honey encryption with Argon2id + XOR masking.</li>
 <li>W2QR automatically detects the format when you scan any QR code. All legacy backups are fully supported.</li></ol></details>
 
-<h3 class="faq-group">Wallet Extensions</h3>
+<h2 class="faq-group">Wallet Extensions</h2>
 <details class="faq"><summary>How do I use the W2QR Wallet (standalone)?</summary><ol class="mini">
 <li>Install the W2QR Remote Signer Chrome extension.</li>
 <li>Open the extension popup and click "Import Account".</li>
@@ -140,7 +140,7 @@
 <li>W2QR never intercepts or modifies Rabby — each wallet operates independently.</li>
 <li>Session expires automatically — re-import to sign again.</li></ol></details>
 
-<h3 class="faq-group">Security &amp; Privacy</h3>
+<h2 class="faq-group">Security &amp; Privacy</h2>
 <details class="faq"><summary>Is my data safe? What does the server know about me?</summary><ol class="mini">
 <li>Your mnemonic, private keys, and password never leave your browser.</li>
 <li>All cryptographic operations (Argon2id, XOR masking) happen client-side in WebAssembly.</li>
@@ -152,7 +152,7 @@
 <li>The server handles paid features (Non-Zero Balances Scanner) and is not needed for core encrypt/decrypt operations.</li></ol></details>
 <p class="link-row"><a href="security.html">Security Model →</a><a href="docs-security-model.html">Full Security Documentation →</a></p>
 
-<h3 class="faq-group">Find Non-Zero Balances</h3>
+<h2 class="faq-group">Find Non-Zero Balances</h2>
 <details class="faq"><summary>What is the Non-Zero Balances Scanner?</summary><ol class="mini">
 <li>Every time you unlock a wallet, W2QR checks the 100 most likely network / asset / derivation-path combinations for free.</li>
 <li>The Scanner lets you go beyond that: you choose the networks, assets, derivation-path patterns and index ranges yourself.</li>
@@ -194,7 +194,7 @@
 <li>Download the redacted version of the report if you want a record of what was found without the phrase in it.</li></ol></details>
 <p class="link-row"><a href="docs-balance-scanner.html">Balance Scanner Docs →</a></p>
 
-<h3 class="faq-group">W2QR Cards</h3>
+<h2 class="faq-group">W2QR Cards</h2>
 <details class="faq"><summary>What are W2QR Cards?</summary><ol class="mini">
 <li>Physical or digital cards with pre-printed QR codes that become wallets when you activate them with your password.</li>
 <li>Each card contains honey-encrypted data — any password applied to it produces a valid BIP-39 mnemonic.</li>
@@ -213,7 +213,7 @@
 <li>Your existing QR codes continue to work exactly as before.</li></ol></details>
 <p class="link-row"><a href="docs-card-wallet.html">W2QR Cards Documentation →</a></p>
 
-<h3 class="faq-group">Plastic Cards</h3>
+<h2 class="faq-group">Plastic Cards</h2>
 <details class="faq"><summary>What is a plastic card?</summary><ol class="mini">
 <li>A plastic card is a pre-printed QR card with honey encryption — credit-card-sized, durable, and easy to carry.</li>
 <li>You can create separate plastic cards for your wallet QR and your password QR — two cards, two locations. Together they open your wallet; apart, each is useless to an attacker.</li>
@@ -228,7 +228,7 @@
 <li>Any backups you create (Google Drive) are additional copies. The printed card remains usable.</li></ol></details>
 <p class="link-row"><a href="docs-plastic-cards.html">Plastic Card Documentation →</a></p>
 
-<h3 class="faq-group">Account &amp; Pricing</h3>
+<h2 class="faq-group">Account &amp; Pricing</h2>
 <details class="faq"><summary>Is W2QR free?</summary><ol class="mini">
 <li>All core features are free: create and restore encrypted QR codes, back up to Google Drive, use the built-in wallet, check balances, and send transactions.</li>
 <li>The only paid feature is the Non-Zero Balances Scanner — a tool for widening the address search or recovering a wallet from a partial seed phrase.</li>

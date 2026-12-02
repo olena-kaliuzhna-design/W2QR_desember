@@ -244,3 +244,25 @@ html:has(body.home) { overflow-x: clip; }
 /* December update: tagline points stacked, as on w2qr.com */
 .tagline__points { flex-direction: column; align-items: center; gap: 8px; }
 .tagline__points p { max-width: 720px; }
+
+/* Accessibility: keep small text on the bright lower sky ≥4.5:1 */
+:root:not([data-theme="light"]) {
+  --sky: linear-gradient(180deg, #0a2357 0%, #15429c 55%, #1f55bc 100%);
+}
+.home .sky--hero::after { opacity: .4; }
+:root:not([data-theme="light"]) .home .story__sub,
+:root:not([data-theme="light"]) .home .step__d,
+:root:not([data-theme="light"]) .home .v-label,
+:root:not([data-theme="light"]) .home .v-caption span,
+:root:not([data-theme="light"]) .home .v-tag,
+:root:not([data-theme="light"]) .home .device span,
+:root:not([data-theme="light"]) .home .devices__label,
+:root:not([data-theme="light"]) .home .flow-tabs__group { color: #e8f0fb; }
+:root:not([data-theme="light"]) .home-foot { color: #ffffff; text-shadow: 0 1px 3px rgba(6, 18, 42, .9); }
+.home-foot { position: relative; }
+.home-foot::before { content: ""; position: absolute; inset: -6px 0 0 0; z-index: -1; background: linear-gradient(0deg, rgba(6, 18, 42, .55), rgba(6, 18, 42, 0)); }
+:root[data-theme="light"] .home-foot::before { background: linear-gradient(0deg, rgba(241, 246, 253, .85), rgba(241, 246, 253, 0)); }
+:root[data-theme="light"] .home .v-caption span,
+:root[data-theme="light"] .home .story__sub,
+:root[data-theme="light"] .home .step__d,
+:root[data-theme="light"] .home .device span { color: #3f5079; }

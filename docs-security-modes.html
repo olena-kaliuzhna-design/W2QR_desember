@@ -35,7 +35,7 @@
     <h1 class="page-title">Encryption & Backup Options</h1>
     <p class="page-sub">Every W2QR wallet uses password-based honey encryption. After creating your encrypted QR, you can strengthen protection with a Strong Password or Google Drive backup.</p>
         <article class="prose">
-<h3>Password-Based Encryption</h3>
+<h2 class="look-h3">Password-Based Encryption</h2>
 <p>W2QR encrypts your seed phrase with your password using honey encryption. The resulting QR code is your backup. To restore, scan the QR and enter your password. There is no mode selection — every wallet uses the same encryption flow.</p>
 <p><strong>How it works:</strong> Your password goes through Argon2id (64 MB memory, 3 iterations), producing a key that is XOR-mixed with your mnemonic entropy. Every password produces a valid mnemonic — there is no way to tell which one is correct without checking the blockchain.</p>
 <ul class="pros">
@@ -45,12 +45,12 @@
 <li>Compatible with all BIP-39 wallets</li>
 <li>Every password decrypts to a valid mnemonic (plausible deniability)</li>
 </ul>
-<h3>Additional Protection</h3>
+<h2 class="look-h3">Additional Protection</h2>
 <p>After creating your encrypted QR, you can add layers of protection. These are layered on top of password encryption — they do not replace it.</p>
 <div class="feature-grid feature-grid--3">
-<div class="feature"><i data-icon="pwd"></i><h3>Strong Password</h3><p>Use the <a href="strong-password.html">Strong Password Generator</a> to derive a quantum-resistant password from a memorable phrase in your native language. Store it as a password QR for easy scanning. If you lose the password QR, regenerate it from the same phrase.</p></div>
-<div class="feature"><i data-icon="drive"></i><h3>Google Drive</h3><p>Back up your encrypted wallet QR to Google Drive. If you lose the physical QR, restore the encrypted data from the cloud. Google never receives your password or seed phrase.</p></div>
-<div class="feature"><i data-icon="card"></i><h3>Plastic Cards</h3><p>Print your wallet QR and password QR on credit-card-sized <a href="docs-plastic-cards.html">plastic cards</a>. Two physical cards that together give you durable, portable access to your wallet.</p></div>
+<div class="feature"><i data-icon="pwd"></i><h2 class="look-h3">Strong Password</h2><p>Use the <a href="strong-password.html">Strong Password Generator</a> to derive a quantum-resistant password from a memorable phrase in your native language. Store it as a password QR for easy scanning. If you lose the password QR, regenerate it from the same phrase.</p></div>
+<div class="feature"><i data-icon="drive"></i><h2 class="look-h3">Google Drive</h2><p>Back up your encrypted wallet QR to Google Drive. If you lose the physical QR, restore the encrypted data from the cloud. Google never receives your password or seed phrase.</p></div>
+<div class="feature"><i data-icon="card"></i><h2 class="look-h3">Plastic Cards</h2><p>Print your wallet QR and password QR on credit-card-sized <a href="docs-plastic-cards.html">plastic cards</a>. Two physical cards that together give you durable, portable access to your wallet.</p></div>
 </div>
 <ul class="pros">
 <li>Strong Password + plastic cards provide layered, quantum-resistant protection</li>
@@ -58,7 +58,7 @@
 <li>Forgot your password? Regenerate it from your memorable phrase</li>
 <li>Honey encryption still active — wrong password produces valid decoys</li>
 </ul>
-<h3>W2QR Cards — Pre-Printed Wallet Cards</h3>
+<h2 class="look-h3">W2QR Cards — Pre-Printed Wallet Cards</h2>
 <p>W2QR Cards are pre-printed physical or digital cards with QR codes. The QR contains random data that becomes a wallet when activated with your chosen password through honey encryption.</p>
 <p><strong>Activation:</strong> Scan the card, enter a password, and receive your unique wallet mnemonic. Use the Strong Password Generator for quantum-resistant protection, and print both wallet QR and password QR on plastic cards.</p>
 <ul class="pros">
@@ -67,7 +67,7 @@
 <li>Add backup features after activation</li>
 <li>Five card design templates (Midnight, Ocean, Emerald, Graphite, Light)</li>
 </ul>
-<h3>Plastic Card Activation</h3>
+<h2 class="look-h3">Plastic Card Activation</h2>
 <p>A pre-printed W2QR plastic card ships with password-only honey encryption. It works immediately as a backup — scan the QR, enter your password, and access your wallet.</p>
 <p><strong>Recommended setup:</strong> use the Strong Password Generator to create a quantum-resistant password from a memorable phrase in your native language, then print the generated password as a second QR on its own plastic card. Back up your wallet QR to Google Drive for extra safety.</p>
 <ul class="pros">
@@ -76,11 +76,11 @@
 <li>Lost the password QR? Regenerate it from your memorable phrase</li>
 <li>Lost the wallet QR? Restore from Google Drive backup</li>
 </ul>
-<h3>Format Compatibility</h3>
+<h2 class="look-h3">Format Compatibility</h2>
 <p>W2QR reads QR codes from all previous format versions, including V1 (text2qr.com) and V2B. Existing encrypted QR codes continue to work regardless of which version created them. New wallets use the current format with password-based encryption.</p>
-<h3>Can I add features later?</h3>
+<h2 class="look-h3">Can I add features later?</h2>
 <p>Yes. You can add protection features to any wallet at any time. Open your encrypted QR, and W2QR will offer to add Google Drive backup and Strong Password. Your original encrypted QR continues to work with just your password.</p>
-<h3>Recovery</h3>
+<h2 class="look-h3">Recovery</h2>
 <p>Google Drive stores your encrypted wallet QR backup — restore it if you lose the physical QR. If you forget your password, regenerate it from the same memorable phrase using the Strong Password Generator. Without these features, your password is the only key — use a Strong Password from a memorable phrase in your native language to ensure you can always regenerate it.</p>
 <p><a href="docs-recovery.html">Learn more about recovery →</a></p>
 
