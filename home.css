@@ -266,3 +266,14 @@ html:has(body.home) { overflow-x: clip; }
 :root[data-theme="light"] .home .story__sub,
 :root[data-theme="light"] .home .step__d,
 :root[data-theme="light"] .home .device span { color: #3f5079; }
+
+/* Active step circle + progress bar use the brand blue of "2QR" (no green) */
+.step.is-active .step__n { background: #9cc8ff; color: #0a2357; }
+.step__bar { background: #9cc8ff; }
+:root[data-theme="light"] .step.is-active .step__n { background: #1a52bb; color: #ffffff; }
+:root[data-theme="light"] .step__bar { background: #1a52bb; }
+.flow-arrow { color: #9cc8ff; }
+:root[data-theme="light"] .flow-arrow { color: #1a52bb; }
+/* tagline accent in the same blue as "2QR" / "any device" */
+.tagline h2 em { background: var(--grad-brand); -webkit-background-clip: text; background-clip: text; color: transparent; }
+:root[data-theme="light"] .tagline h2 em { background: linear-gradient(135deg, #3f7be8, #1a4aa8); -webkit-background-clip: text; background-clip: text; color: transparent; }
